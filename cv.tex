@@ -1,0 +1,261 @@
+\documentclass[10pt, letterpaper]{article}
+
+% Packages
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[empty]{fullpage}
+\usepackage{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{xcolor}
+
+% Margin Setup
+\geometry{left=0.6in, top=0.5in, right=0.6in, bottom=0.5in}
+
+% Custom Commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+% NEW COMMAND: Creates a Bold Header followed by the description
+\newcommand{\resumeItemHeader}[2]{
+  \item\small{
+    \textbf{#1}{: #2 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+% Formatting Sections
+\titleformat{\section}{
+  \vspace{-8pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%
+\begin{document}
+
+%----------HEADER----------
+\begin{center}
+    {\Huge \scshape Shamir Husein} \\ \vspace{4pt}
+    \small Jakarta, Indonesia $|$ (+62) 85814047999 $|$ \href{mailto:shamirhusein@gmail.com}{\underline{shamirhusein@gmail.com}} \\
+    \href{https://linkedin.com/in/shamirhusein/}{\underline{linkedin.com/in/shamirhusein}} $|$
+    \href{https://shamirhusein.my.id}{\underline{shamirhusein.my.id}} $|$
+    \href{https://github.com/shamir92}{\underline{github.com/shamir92}}
+\end{center}
+
+%----------SUMMARY----------
+\section{Professional Summary}
+\small{
+Hands-on Engineering Manager with a strong technical background in Go, Python, and AWS. I focus on removing obstacles for my team and providing the architectural guidance needed to build scalable microservices. Passionate about mentoring engineers and maintaining a culture of technical excellence and continuous improvement. My goal is to architect high-throughput systems capable of handling millions of requests per second, balancing extreme technical scalability with sustainable business profitability.
+}
+
+%----------SKILLS----------
+\section{Technical Skills \& Core Competencies}
+\begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Technical Strategy}{: System Architecture, Microservices Patterns, Cloud Native (AWS EKS), Legacy Modernization, Event-Driven Design} \\
+     \textbf{Engineering Ops}{: CI/CD Pipeline Design (ArgoCD), Cloud Native Observability (LGTM Stack), FinOps \& Cost Optimization} \\
+     \textbf{Leadership}{: Technical Mentorship, RFC/Design Review, Hiring, Agile Delivery, Incident Command, Performance Review} \\
+     \textbf{AI Strategy}{: AI Agent Workflow with n8n} \\
+     \textbf{Tech Stack}{: Go (Golang), Python, PHP, Docker, Kubernetes, AWS (ECS, EKS, RDS, SQS), Redis, Fluentd, BigQuery}
+    }}
+\end{itemize}
+
+%----------EXPERIENCE----------
+\section{Professional Experience}
+\resumeSubHeadingListStart
+
+    % Experience 1
+    \resumeSubheading
+      {Inovasi Finansial Untuk Indonesia (Pijar.com, Infinid.id)}{Jakarta, Indonesia}
+      {Engineering Manager}{Aug 2024 -- Present}
+      \resumeItemListStart
+        \resumeItemHeader{Leadership \& Team Growth}
+        {Lead, mentor, and elevate a high-performing engineering team—guiding 5–6 direct engineers while mobilizing the full 14-engineer
+organization for mission-critical initiatives—by providing strong technical leadership, hiring and onboarding top talent, and fostering a
+culture of continuous learning and ownership through structured programs such as 1-on-1s, Personal OKRs for innovation, tech talks, and
+brown bag sessions.}
+        
+        \resumeItemHeader{Technical Strategy \& Execution}
+        {Architected and optimized Pijar’s core banking system (Fineract) for scalable, compliant integration with the financial ecosystem;
+transformed disbursement workflows by reducing processing time from 4–8 hours to 30–60 minutes through automation, queue
+optimization, and real-time approvals; streamlined loan servicing by collapsing manual repayment processing from 2–3 hours to under 5
+minutes via in-app automation and straight-through processing; drove end-to-end back-office automation for loan origination and servicing
+across Infinid and Pijar to eliminate bottlenecks and improve operational throughput; championed DevOps excellence by scaling CI/CD
+pipelines, IaC, and automated testing for rapid, reliable deployments; and led AI initiatives via internal hackathons, leveraging AI and n8n to
+automate core business processes.}
+        
+        \resumeItemHeader{System Reliability \& Scalability}
+        {Strengthened system observability through comprehensive monitoring, logging, and alerting using self-managed LGTM stacks, achieving
+99.9% uptime and faster incident resolution; led incident response and post-mortem analyses to drive systemic fixes and prevent
+recurrence; and reduced technical debt by modernizing the platform through refactoring, microservices adoption, and event-driven
+architecture to improve long-term maintainability.}
+        
+        \resumeItemHeader{Cross-functional Collaboration}
+        {Partnered with Product, Design, Compliance, and Business teams to align engineering solutions with strategic goals while ensuring
+regulatory compliance (KYC, fraud detection); spearheaded integrations with third-party risk and data providers (Verihubs, Pefindo, FDC,
+CBI) to enable automated verification, credit scoring, and fraud detection—reducing manual checks by ~70%; built in-house collection
+systems for Pijar and Infinid, eliminating 100% dependency on third-party vendors and delivering direct cost savings; replaced Zoho with a
+fully in-house CRM to reduce licensing costs and strengthen data ownership; and led ISO certification efforts for Pijar and Infinid, reinforcing
+compliance posture and operational credibility.}
+
+        \resumeItemHeader{Projects Infinid}
+        {EDA Template that being will being used at Pijar, Loan Calculator Cron (Reminder system), Infinid Collection (Nocobase), LGTM
+supported by existing system that built by my predecesor.}
+        \resumeItemHeader{Projects Pijar}
+        {Pijar Shield (Internal CRM), Pijar Marketplace (Lender App), Pijar Fineract (CBS), Pijar Collection CRM (Nocobase), Pijar User App (by
+Mobile Team), Pijar Espo CRM (By TechOps), Pijar LGTM (Infrastructure), Pijar AI (poc with N8N), Pijar EDM (with Wazuh and Fleet), Pijar
+VPN (openvpn), Pijar Argocd with Github Action \& AWS EKS, Pijar Risk (KYC, Income Profiling), Pijar Workflow (audit logs) with supported
+system authentication service, fineract, application service, customer service, documeng generation service, espocrm, notification service, fleet, income credit, income risk, krakend, natsio-eda, wazuh, lgtm, argocd, n8n, kubernetes cron.}
+        \resumeItemHeader{Tech Stacks}
+        {Go-lang, AWS, Kubernetes (AWS EKS), CBS (Fineract, Mifos), Nats.io, Github Action CI with ArgoCD, Event-Driven Architecture,
+Redis, PostgreSQL (RDS/Aurora), Nocobase, N8N for AI project, LGTM for Observability, React JS, and React Native.}
+      \resumeItemListEnd
+
+    % Experience 2
+    \resumeSubheading
+      {Hukumonline.com}{Jakarta, Indonesia}
+      {Engineering Manager}{Apr 2022 -- Jul 2024}
+      \resumeItemListStart
+        \resumeItemHeader{Strategic Leadership}
+        {Spearheaded the evaluation and optimization of development processes for the Premium Contents Team, significantly enhancing project delivery and output quality.}
+        
+        \resumeItemHeader{Cloud Infrastructure Overhaul}
+        {Orchestrated a complex migration of all cloud services from AWS and Digital Ocean to AWS EKS (Kubernetes), using EC2 spot node instances. Resulted in a robust production environment supporting over 210 pods and 150 deployments, yielding monthly cost savings of over \$2,000 and improving service utilization from 10-20\% to over 80\%.}
+
+        \resumeItemHeader{Cross-Functional Collaboration}
+        {Fostered strong interdepartmental ties to ensure minimal network disruptions and enhance system reliability.}
+        
+        \resumeItemHeader{Innovative Technology Solutions}
+        {Led a diverse team of over 20 engineers in the complete rebuild of the Regulatory Compliance System using cutting-edge technologies such as Go, React + Next JS, AWS ElastiCache, and AWS RDS MySQL.}
+        \resumeItemHeader{Tech Stack}
+        {Go, Next.js, AWS EKS, Kubernetes, AWS RDS MySQL, Redis ElastiCache.}
+        
+
+      \resumeItemListEnd
+
+    % Experience 3
+    \resumeSubheading
+      {Delegate Pte Ltd}{Singapore (Remote/Hybrid)}
+      {Head Of Engineering}{Oct 2019 -- Apr 2022}
+      \resumeItemListStart
+        \resumeItemHeader{System Architecture}
+        {Led the transition from a monolithic system architecture to a scalable microservices architecture. This strategic overhaul facilitated expansion into three countries (Singapore, Malaysia, Indonesia), improving system robustness and scalability.}
+        
+        \resumeItemHeader{Event Technology Management}
+        {Developed and maintained 'Delegate Play,' a virtual event platform that successfully handled 2,000 to 4,000 real-time users, ensuring smooth operation during high-traffic events monitored via New Relic.}
+        
+        \resumeItemHeader{Team Development}
+        {Established and nurtured a foundational team of six, comprising both front-end and back-end engineers. Implemented Agile methodologies, enhancing team dynamics and project management.}
+        
+        \resumeItemHeader{Resource Optimization}
+        {Managed resource allocation and utilization within the Technology department, fostering a culture of efficiency and continuous improvement.}
+        \resumeItemHeader{Tech Stacks}
+        {Python, AWS, WebSockets, New Relic, Node JS, Strapi, GraphQl, etc}
+      \resumeItemListEnd
+
+    % Experience 4
+    \resumeSubheading
+      {Mobilkamu.com}{Jakarta, Indonesia}
+      {Engineering Manager}{Nov 2018 -- Oct 2019}
+      \resumeItemListStart
+        \resumeItemHeader{Team Formation and Leadership}
+        {Successfully built and led a team of 13 engineers, fostering a collaborative and innovative work
+environment that emphasized skill development and professional growth.}
+        
+        \resumeItemHeader{Product Development Oversight}
+        {Directed the engineering efforts for key systems and products, ensuring the delivery of high-quality
+software solutions tailored to business needs. Managed all aspects of product releases, from ideation to deployment.}
+        
+        \resumeItemHeader{Infrastructure Management}
+        {Oversaw the architectural design and budgeting of AWS services, optimizing cloud resources to align with
+operational needs and cost efficiency.}
+        \resumeItemHeader{Operational Excellence:}
+        {Enhanced system reliability and performance by implementing best practices in software development and cloud
+management, resulting in improved operational efficiency and customer satisfaction.}
+        \resumeItemHeader{Tech Stacks}
+        {AWS, PHP Laravel, RDS MariaDB.}
+      \resumeItemListEnd
+
+    % Experience 5
+    \resumeSubheading
+      {Mobilkamu.com}{Jakarta, Indonesia}
+      {Senior Backend Developer}{Apr 2018 -- Nov 2018}
+      \resumeItemListStart
+        \resumeItemHeader{Innovative Development}
+        {Spearheaded the design and implementation of a Mobile First Sales Calculator for new car purchases, integrating
+complex financing and insurance rules from partners, which transitioned from paper-based processes to a fully digital system.}
+        
+        \resumeItemHeader{System Integration}
+        {Developed a comprehensive dashboard for monitoring car purchasing orders linked to the Mobile First
+Sales Calculator, improving the operational process efficiency by 50\%.}
+        
+        \resumeItemHeader{Cloud Solutions}
+        {Played a pivotal role in establishing the entire backend infrastructure on AWS Cloud, ensuring scalable and reliable cloud
+services that supported the digital transformation of car sales operations.}
+        \resumeItemHeader{Tech Stacks}
+        {AWS, PHP Laravel, RDS MariaDB}
+      \resumeItemListEnd
+
+    % Experience 6
+    \resumeSubheading
+      {Pegipegi.com}{Jakarta, Indonesia}
+      {PHP Developer}{Mar 2017 -- Apr 2018}
+      \resumeItemListStart
+        \resumeItemHeader{Logging Infrastructure}
+        {Developed a logging architecture using Fluentd, BigQuery, and Tableau, which streamlined system monitoring and data visualization.}
+        
+        \resumeItemHeader{System Development}
+        {Managed the development and ongoing maintenance of the Single Sign-On (SSO) system,
+enhancing user data handling and transaction processing across interconnected systems.}
+        \resumeItemHeader{Data Analysis and Reporting}
+        {Created and refined business data analysis tools, which significantly improved data-driven decision-making
+processes.}
+        \resumeItemHeader{Project Innovation}
+        {Led the design and implementation of an anomaly detection system for international flight booking, improving accuracy
+and user experience.}
+        \resumeItemHeader{Tech Stacks}
+        {AWS, PHP Laravel, MariaDB, Rest API, FluentD, BigQuery, Tableau}
+     \resumeItemListEnd
+    % Experience 7
+    \resumeSubheading
+      {Prasetiya Mulya Business School}{Jakarta, Indonesia}
+      {PHP Developer}{Jul 2015 -- Mar 2017}
+      \resumeItemListStart
+        \resumeItemHeader{System Maintenance}
+        {Responsible for the ongoing maintenance and enhancement of the Library’s Self-Service system, reducing the book lending process time by 75\% through automation.}
+        \resumeItemHeader{Innovative Solutions}
+        {Pioneered the development of department-specific applications, utilizing Laravel to create robust, maintainable, and scalable systems.}
+        \resumeItemHeader{System Development}
+        {Designed and implemented tailored software solutions to meet the departmental needs, enhancing operational
+efficiency and user experience.}
+        \resumeItemHeader{Tech Stacks}
+        {On premise, PHP Laravel, MariaDB}
+      \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%----------EDUCATION----------
+\section{Education}
+\resumeSubHeadingListStart
+    \resumeSubheading
+      {Bina Nusantara University}{Jakarta, Indonesia}
+      {Bachelor of Science, Computer Science}{2014}
+\resumeSubHeadingListEnd
+
+\end{document}
